@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Knight - Play Chess Online</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">♞ Chess Knight</a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">☰</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#play">Play</a></li>
+                <li><a href="#puzzles">Puzzles</a></li>
+                <li><a href="#learn">Learn</a></li>
+                <li><a href="#watch">Watch</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <button class="btn btn-dark" id="login-btn">Login</button>
+                <button class="btn btn-green" id="signup-btn">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Message banner-->
+        <div class="message" id="message">Welcome! Choose a square on the chessboard or explore the features.</div>
+
+        <!-- Main hero section -->
+        <section class="hero" id="play">
+            <div class="hero-text">
+                <p class="small-heading">YOUR NEXT MOVE STARTS HERE</p>
+                <h1>Play Chess Online on the #1 Site!</h1>
+                <p class="tagline">Improve your skills, solve puzzles, and play chess with people from around the world.</p>
+                <button class="btn btn-green play-button" id="play-now-btn">Play Now</button>
+            </div>
+
+            <!-- Chessboard preview -->
+            <div class="board-area">
+                <div class="board" id="chessboard"></div>
+                <p class="board-status" id="board-status">Click any square to select it.</p>
+            </div>
+        </section>
+
+        <!-- Features section -->
+        <section class="features" id="puzzles">
+            <div class="section-heading">
+                <p class="small-heading">EXPLORE CHESS</p>
+                <h2>Everything you need to get better</h2>
+            </div>
+
+            <div class="feature-container">
+                <article class="feature-card">
+                    <div class="feature-icon">♟</div>
+                    <h3>Play Online</h3>
+                    <p>Challenge players and enjoy a new chess game whenever you want.</p>
+                    <button class="btn btn-green feature-btn" data-feature="Play Online">Explore</button>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3>Puzzles</h3>
+                    <p>Practice your thinking skills with fun chess puzzles.</p>
+                    <button class="btn btn-green feature-btn" data-feature="Puzzles">Explore</button>
+                </article>
+
+                <article class="feature-card" id="learn">
+                    <div class="feature-icon">📘</div>
+                    <h3>Lessons</h3>
+                    <p>Learn chess rules, strategies, and useful opening ideas.</p>
+                    <button class="btn btn-green feature-btn" data-feature="Lessons">Explore</button>
+                </article>
+
+                <article class="feature-card" id="watch">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Tournaments</h3>
+                    <p>Take part in tournaments and test your chess skills.</p>
+                    <button class="btn btn-green feature-btn" data-feature="Tournaments">Explore</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Call to action section -->
+        <section class="cta">
+            <h2>Ready to make your move?</h2>
+            <p>Create a free account and start your chess journey today.</p>
+            <button class="btn btn-light" id="get-started-btn">Get Started</button>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#" class="logo">♞ Chess Knight</a>
+            <div class="footer-links">
+                <a href="#play">Play</a>
+                <a href="#puzzles">Puzzles</a>
+                <a href="#learn">Learn</a>
+                <a href="#watch">Watch</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Chess Knight. Made for a college web development project.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
